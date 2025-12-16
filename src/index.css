@@ -1,0 +1,10 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f1f5f9; /* light slate */
+  color: #1e293b;
+}
