@@ -110,7 +110,8 @@ export default function TransportDashboard() {
       </header>
 
       {/* TABLE */}
-      <table className="routes-table">
+      <div className="table-wrapper">
+        <table className="routes-table">
         <thead>
           <tr>
             <th>S.No</th>
@@ -161,6 +162,7 @@ export default function TransportDashboard() {
           )}
         </tbody>
       </table>
+      </div>
 
       {/* TOAST */}
       {toast && <div className="toast">{toast}</div>}
